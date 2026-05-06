@@ -1,0 +1,5 @@
+Cart Items: 
+Milk : 45
+Chips : 55
+Purchased Items: 
+Chocolate : is purchased now!

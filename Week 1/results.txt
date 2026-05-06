@@ -1,0 +1,10 @@
+Student Marks: 98
+Grade: A Grade
+Student Marks: 4
+Grade: Fail
+Student Marks: 34
+Grade: Fail
+Student Marks: 74
+Grade: C Grade
+Student Marks: 46
+Grade: D Grade
